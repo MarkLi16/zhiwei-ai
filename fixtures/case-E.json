@@ -1,0 +1,1391 @@
+{
+  "bazi": {
+    "birthInfo": {
+      "year": 1993,
+      "month": 1,
+      "day": 8,
+      "hour": 14,
+      "minute": 38,
+      "isLunar": false,
+      "gender": "male",
+      "timeZone": 8
+    },
+    "siZhu": {
+      "year": {
+        "gan": "壬",
+        "zhi": "申"
+      },
+      "month": {
+        "gan": "癸",
+        "zhi": "丑"
+      },
+      "day": {
+        "gan": "己",
+        "zhi": "丑"
+      },
+      "hour": {
+        "gan": "辛",
+        "zhi": "未"
+      }
+    },
+    "dayMaster": "己",
+    "shiShen": {
+      "year": "正财",
+      "month": "偏财",
+      "day": "比肩",
+      "hour": "食神"
+    },
+    "zhangSheng": {
+      "year": "沐浴",
+      "month": "墓",
+      "day": "墓",
+      "hour": "冠带"
+    },
+    "naYin": {
+      "year": "剑锋金",
+      "month": "桑柘木",
+      "day": "霹雳火",
+      "hour": "路旁土"
+    },
+    "dayunStart": 8,
+    "dayun": [
+      {
+        "ganZhi": {
+          "gan": "甲",
+          "zhi": "寅"
+        },
+        "startAge": 9,
+        "startYear": 2001,
+        "endYear": 2010,
+        "ganShiShen": "正官",
+        "zhiShiShen": "正官",
+        "liuNian": [
+          {
+            "year": 2001,
+            "age": 9,
+            "ganZhi": {
+              "gan": "辛",
+              "zhi": "巳"
+            }
+          },
+          {
+            "year": 2002,
+            "age": 10,
+            "ganZhi": {
+              "gan": "壬",
+              "zhi": "午"
+            }
+          },
+          {
+            "year": 2003,
+            "age": 11,
+            "ganZhi": {
+              "gan": "癸",
+              "zhi": "未"
+            }
+          },
+          {
+            "year": 2004,
+            "age": 12,
+            "ganZhi": {
+              "gan": "甲",
+              "zhi": "申"
+            }
+          },
+          {
+            "year": 2005,
+            "age": 13,
+            "ganZhi": {
+              "gan": "乙",
+              "zhi": "酉"
+            }
+          },
+          {
+            "year": 2006,
+            "age": 14,
+            "ganZhi": {
+              "gan": "丙",
+              "zhi": "戌"
+            }
+          },
+          {
+            "year": 2007,
+            "age": 15,
+            "ganZhi": {
+              "gan": "丁",
+              "zhi": "亥"
+            }
+          },
+          {
+            "year": 2008,
+            "age": 16,
+            "ganZhi": {
+              "gan": "戊",
+              "zhi": "子"
+            }
+          },
+          {
+            "year": 2009,
+            "age": 17,
+            "ganZhi": {
+              "gan": "己",
+              "zhi": "丑"
+            }
+          },
+          {
+            "year": 2010,
+            "age": 18,
+            "ganZhi": {
+              "gan": "庚",
+              "zhi": "寅"
+            }
+          }
+        ]
+      },
+      {
+        "ganZhi": {
+          "gan": "乙",
+          "zhi": "卯"
+        },
+        "startAge": 19,
+        "startYear": 2011,
+        "endYear": 2020,
+        "ganShiShen": "七杀",
+        "zhiShiShen": "七杀",
+        "liuNian": [
+          {
+            "year": 2011,
+            "age": 19,
+            "ganZhi": {
+              "gan": "辛",
+              "zhi": "卯"
+            }
+          },
+          {
+            "year": 2012,
+            "age": 20,
+            "ganZhi": {
+              "gan": "壬",
+              "zhi": "辰"
+            }
+          },
+          {
+            "year": 2013,
+            "age": 21,
+            "ganZhi": {
+              "gan": "癸",
+              "zhi": "巳"
+            }
+          },
+          {
+            "year": 2014,
+            "age": 22,
+            "ganZhi": {
+              "gan": "甲",
+              "zhi": "午"
+            }
+          },
+          {
+            "year": 2015,
+            "age": 23,
+            "ganZhi": {
+              "gan": "乙",
+              "zhi": "未"
+            }
+          },
+          {
+            "year": 2016,
+            "age": 24,
+            "ganZhi": {
+              "gan": "丙",
+              "zhi": "申"
+            }
+          },
+          {
+            "year": 2017,
+            "age": 25,
+            "ganZhi": {
+              "gan": "丁",
+              "zhi": "酉"
+            }
+          },
+          {
+            "year": 2018,
+            "age": 26,
+            "ganZhi": {
+              "gan": "戊",
+              "zhi": "戌"
+            }
+          },
+          {
+            "year": 2019,
+            "age": 27,
+            "ganZhi": {
+              "gan": "己",
+              "zhi": "亥"
+            }
+          },
+          {
+            "year": 2020,
+            "age": 28,
+            "ganZhi": {
+              "gan": "庚",
+              "zhi": "子"
+            }
+          }
+        ]
+      },
+      {
+        "ganZhi": {
+          "gan": "丙",
+          "zhi": "辰"
+        },
+        "startAge": 29,
+        "startYear": 2021,
+        "endYear": 2030,
+        "ganShiShen": "正印",
+        "zhiShiShen": "劫财",
+        "liuNian": [
+          {
+            "year": 2021,
+            "age": 29,
+            "ganZhi": {
+              "gan": "辛",
+              "zhi": "丑"
+            }
+          },
+          {
+            "year": 2022,
+            "age": 30,
+            "ganZhi": {
+              "gan": "壬",
+              "zhi": "寅"
+            }
+          },
+          {
+            "year": 2023,
+            "age": 31,
+            "ganZhi": {
+              "gan": "癸",
+              "zhi": "卯"
+            }
+          },
+          {
+            "year": 2024,
+            "age": 32,
+            "ganZhi": {
+              "gan": "甲",
+              "zhi": "辰"
+            }
+          },
+          {
+            "year": 2025,
+            "age": 33,
+            "ganZhi": {
+              "gan": "乙",
+              "zhi": "巳"
+            }
+          },
+          {
+            "year": 2026,
+            "age": 34,
+            "ganZhi": {
+              "gan": "丙",
+              "zhi": "午"
+            }
+          },
+          {
+            "year": 2027,
+            "age": 35,
+            "ganZhi": {
+              "gan": "丁",
+              "zhi": "未"
+            }
+          },
+          {
+            "year": 2028,
+            "age": 36,
+            "ganZhi": {
+              "gan": "戊",
+              "zhi": "申"
+            }
+          },
+          {
+            "year": 2029,
+            "age": 37,
+            "ganZhi": {
+              "gan": "己",
+              "zhi": "酉"
+            }
+          },
+          {
+            "year": 2030,
+            "age": 38,
+            "ganZhi": {
+              "gan": "庚",
+              "zhi": "戌"
+            }
+          }
+        ]
+      },
+      {
+        "ganZhi": {
+          "gan": "丁",
+          "zhi": "巳"
+        },
+        "startAge": 39,
+        "startYear": 2031,
+        "endYear": 2040,
+        "ganShiShen": "偏印",
+        "zhiShiShen": "正印",
+        "liuNian": [
+          {
+            "year": 2031,
+            "age": 39,
+            "ganZhi": {
+              "gan": "辛",
+              "zhi": "亥"
+            }
+          },
+          {
+            "year": 2032,
+            "age": 40,
+            "ganZhi": {
+              "gan": "壬",
+              "zhi": "子"
+            }
+          },
+          {
+            "year": 2033,
+            "age": 41,
+            "ganZhi": {
+              "gan": "癸",
+              "zhi": "丑"
+            }
+          },
+          {
+            "year": 2034,
+            "age": 42,
+            "ganZhi": {
+              "gan": "甲",
+              "zhi": "寅"
+            }
+          },
+          {
+            "year": 2035,
+            "age": 43,
+            "ganZhi": {
+              "gan": "乙",
+              "zhi": "卯"
+            }
+          },
+          {
+            "year": 2036,
+            "age": 44,
+            "ganZhi": {
+              "gan": "丙",
+              "zhi": "辰"
+            }
+          },
+          {
+            "year": 2037,
+            "age": 45,
+            "ganZhi": {
+              "gan": "丁",
+              "zhi": "巳"
+            }
+          },
+          {
+            "year": 2038,
+            "age": 46,
+            "ganZhi": {
+              "gan": "戊",
+              "zhi": "午"
+            }
+          },
+          {
+            "year": 2039,
+            "age": 47,
+            "ganZhi": {
+              "gan": "己",
+              "zhi": "未"
+            }
+          },
+          {
+            "year": 2040,
+            "age": 48,
+            "ganZhi": {
+              "gan": "庚",
+              "zhi": "申"
+            }
+          }
+        ]
+      },
+      {
+        "ganZhi": {
+          "gan": "戊",
+          "zhi": "午"
+        },
+        "startAge": 49,
+        "startYear": 2041,
+        "endYear": 2050,
+        "ganShiShen": "劫财",
+        "zhiShiShen": "偏印",
+        "liuNian": [
+          {
+            "year": 2041,
+            "age": 49,
+            "ganZhi": {
+              "gan": "辛",
+              "zhi": "酉"
+            }
+          },
+          {
+            "year": 2042,
+            "age": 50,
+            "ganZhi": {
+              "gan": "壬",
+              "zhi": "戌"
+            }
+          },
+          {
+            "year": 2043,
+            "age": 51,
+            "ganZhi": {
+              "gan": "癸",
+              "zhi": "亥"
+            }
+          },
+          {
+            "year": 2044,
+            "age": 52,
+            "ganZhi": {
+              "gan": "甲",
+              "zhi": "子"
+            }
+          },
+          {
+            "year": 2045,
+            "age": 53,
+            "ganZhi": {
+              "gan": "乙",
+              "zhi": "丑"
+            }
+          },
+          {
+            "year": 2046,
+            "age": 54,
+            "ganZhi": {
+              "gan": "丙",
+              "zhi": "寅"
+            }
+          },
+          {
+            "year": 2047,
+            "age": 55,
+            "ganZhi": {
+              "gan": "丁",
+              "zhi": "卯"
+            }
+          },
+          {
+            "year": 2048,
+            "age": 56,
+            "ganZhi": {
+              "gan": "戊",
+              "zhi": "辰"
+            }
+          },
+          {
+            "year": 2049,
+            "age": 57,
+            "ganZhi": {
+              "gan": "己",
+              "zhi": "巳"
+            }
+          },
+          {
+            "year": 2050,
+            "age": 58,
+            "ganZhi": {
+              "gan": "庚",
+              "zhi": "午"
+            }
+          }
+        ]
+      },
+      {
+        "ganZhi": {
+          "gan": "己",
+          "zhi": "未"
+        },
+        "startAge": 59,
+        "startYear": 2051,
+        "endYear": 2060,
+        "ganShiShen": "比肩",
+        "zhiShiShen": "比肩",
+        "liuNian": [
+          {
+            "year": 2051,
+            "age": 59,
+            "ganZhi": {
+              "gan": "辛",
+              "zhi": "未"
+            }
+          },
+          {
+            "year": 2052,
+            "age": 60,
+            "ganZhi": {
+              "gan": "壬",
+              "zhi": "申"
+            }
+          },
+          {
+            "year": 2053,
+            "age": 61,
+            "ganZhi": {
+              "gan": "癸",
+              "zhi": "酉"
+            }
+          },
+          {
+            "year": 2054,
+            "age": 62,
+            "ganZhi": {
+              "gan": "甲",
+              "zhi": "戌"
+            }
+          },
+          {
+            "year": 2055,
+            "age": 63,
+            "ganZhi": {
+              "gan": "乙",
+              "zhi": "亥"
+            }
+          },
+          {
+            "year": 2056,
+            "age": 64,
+            "ganZhi": {
+              "gan": "丙",
+              "zhi": "子"
+            }
+          },
+          {
+            "year": 2057,
+            "age": 65,
+            "ganZhi": {
+              "gan": "丁",
+              "zhi": "丑"
+            }
+          },
+          {
+            "year": 2058,
+            "age": 66,
+            "ganZhi": {
+              "gan": "戊",
+              "zhi": "寅"
+            }
+          },
+          {
+            "year": 2059,
+            "age": 67,
+            "ganZhi": {
+              "gan": "己",
+              "zhi": "卯"
+            }
+          },
+          {
+            "year": 2060,
+            "age": 68,
+            "ganZhi": {
+              "gan": "庚",
+              "zhi": "辰"
+            }
+          }
+        ]
+      },
+      {
+        "ganZhi": {
+          "gan": "庚",
+          "zhi": "申"
+        },
+        "startAge": 69,
+        "startYear": 2061,
+        "endYear": 2070,
+        "ganShiShen": "伤官",
+        "zhiShiShen": "伤官",
+        "liuNian": [
+          {
+            "year": 2061,
+            "age": 69,
+            "ganZhi": {
+              "gan": "辛",
+              "zhi": "巳"
+            }
+          },
+          {
+            "year": 2062,
+            "age": 70,
+            "ganZhi": {
+              "gan": "壬",
+              "zhi": "午"
+            }
+          },
+          {
+            "year": 2063,
+            "age": 71,
+            "ganZhi": {
+              "gan": "癸",
+              "zhi": "未"
+            }
+          },
+          {
+            "year": 2064,
+            "age": 72,
+            "ganZhi": {
+              "gan": "甲",
+              "zhi": "申"
+            }
+          },
+          {
+            "year": 2065,
+            "age": 73,
+            "ganZhi": {
+              "gan": "乙",
+              "zhi": "酉"
+            }
+          },
+          {
+            "year": 2066,
+            "age": 74,
+            "ganZhi": {
+              "gan": "丙",
+              "zhi": "戌"
+            }
+          },
+          {
+            "year": 2067,
+            "age": 75,
+            "ganZhi": {
+              "gan": "丁",
+              "zhi": "亥"
+            }
+          },
+          {
+            "year": 2068,
+            "age": 76,
+            "ganZhi": {
+              "gan": "戊",
+              "zhi": "子"
+            }
+          },
+          {
+            "year": 2069,
+            "age": 77,
+            "ganZhi": {
+              "gan": "己",
+              "zhi": "丑"
+            }
+          },
+          {
+            "year": 2070,
+            "age": 78,
+            "ganZhi": {
+              "gan": "庚",
+              "zhi": "寅"
+            }
+          }
+        ]
+      },
+      {
+        "ganZhi": {
+          "gan": "辛",
+          "zhi": "酉"
+        },
+        "startAge": 79,
+        "startYear": 2071,
+        "endYear": 2080,
+        "ganShiShen": "食神",
+        "zhiShiShen": "食神",
+        "liuNian": [
+          {
+            "year": 2071,
+            "age": 79,
+            "ganZhi": {
+              "gan": "辛",
+              "zhi": "卯"
+            }
+          },
+          {
+            "year": 2072,
+            "age": 80,
+            "ganZhi": {
+              "gan": "壬",
+              "zhi": "辰"
+            }
+          },
+          {
+            "year": 2073,
+            "age": 81,
+            "ganZhi": {
+              "gan": "癸",
+              "zhi": "巳"
+            }
+          },
+          {
+            "year": 2074,
+            "age": 82,
+            "ganZhi": {
+              "gan": "甲",
+              "zhi": "午"
+            }
+          },
+          {
+            "year": 2075,
+            "age": 83,
+            "ganZhi": {
+              "gan": "乙",
+              "zhi": "未"
+            }
+          },
+          {
+            "year": 2076,
+            "age": 84,
+            "ganZhi": {
+              "gan": "丙",
+              "zhi": "申"
+            }
+          },
+          {
+            "year": 2077,
+            "age": 85,
+            "ganZhi": {
+              "gan": "丁",
+              "zhi": "酉"
+            }
+          },
+          {
+            "year": 2078,
+            "age": 86,
+            "ganZhi": {
+              "gan": "戊",
+              "zhi": "戌"
+            }
+          },
+          {
+            "year": 2079,
+            "age": 87,
+            "ganZhi": {
+              "gan": "己",
+              "zhi": "亥"
+            }
+          },
+          {
+            "year": 2080,
+            "age": 88,
+            "ganZhi": {
+              "gan": "庚",
+              "zhi": "子"
+            }
+          }
+        ]
+      },
+      {
+        "ganZhi": {
+          "gan": "壬",
+          "zhi": "戌"
+        },
+        "startAge": 89,
+        "startYear": 2081,
+        "endYear": 2090,
+        "ganShiShen": "正财",
+        "zhiShiShen": "劫财",
+        "liuNian": [
+          {
+            "year": 2081,
+            "age": 89,
+            "ganZhi": {
+              "gan": "辛",
+              "zhi": "丑"
+            }
+          },
+          {
+            "year": 2082,
+            "age": 90,
+            "ganZhi": {
+              "gan": "壬",
+              "zhi": "寅"
+            }
+          },
+          {
+            "year": 2083,
+            "age": 91,
+            "ganZhi": {
+              "gan": "癸",
+              "zhi": "卯"
+            }
+          },
+          {
+            "year": 2084,
+            "age": 92,
+            "ganZhi": {
+              "gan": "甲",
+              "zhi": "辰"
+            }
+          },
+          {
+            "year": 2085,
+            "age": 93,
+            "ganZhi": {
+              "gan": "乙",
+              "zhi": "巳"
+            }
+          },
+          {
+            "year": 2086,
+            "age": 94,
+            "ganZhi": {
+              "gan": "丙",
+              "zhi": "午"
+            }
+          },
+          {
+            "year": 2087,
+            "age": 95,
+            "ganZhi": {
+              "gan": "丁",
+              "zhi": "未"
+            }
+          },
+          {
+            "year": 2088,
+            "age": 96,
+            "ganZhi": {
+              "gan": "戊",
+              "zhi": "申"
+            }
+          },
+          {
+            "year": 2089,
+            "age": 97,
+            "ganZhi": {
+              "gan": "己",
+              "zhi": "酉"
+            }
+          },
+          {
+            "year": 2090,
+            "age": 98,
+            "ganZhi": {
+              "gan": "庚",
+              "zhi": "戌"
+            }
+          }
+        ]
+      }
+    ],
+    "cangGan": {
+      "year": [
+        {
+          "gan": "庚",
+          "shiShen": "伤官"
+        },
+        {
+          "gan": "壬",
+          "shiShen": "正财"
+        },
+        {
+          "gan": "戊",
+          "shiShen": "劫财"
+        }
+      ],
+      "month": [
+        {
+          "gan": "己",
+          "shiShen": "比肩"
+        },
+        {
+          "gan": "癸",
+          "shiShen": "偏财"
+        },
+        {
+          "gan": "辛",
+          "shiShen": "食神"
+        }
+      ],
+      "day": [
+        {
+          "gan": "己",
+          "shiShen": "比肩"
+        },
+        {
+          "gan": "癸",
+          "shiShen": "偏财"
+        },
+        {
+          "gan": "辛",
+          "shiShen": "食神"
+        }
+      ],
+      "hour": [
+        {
+          "gan": "己",
+          "shiShen": "比肩"
+        },
+        {
+          "gan": "丁",
+          "shiShen": "偏印"
+        },
+        {
+          "gan": "乙",
+          "shiShen": "七杀"
+        }
+      ]
+    }
+  },
+  "ziwei": {
+    "birthInfo": {
+      "year": 1993,
+      "month": 1,
+      "day": 8,
+      "hour": 14,
+      "minute": 38,
+      "isLunar": false,
+      "gender": "male",
+      "timeZone": 8
+    },
+    "lunarDate": {
+      "year": 1992,
+      "month": 12,
+      "day": 16,
+      "monthCn": "腊",
+      "dayCn": "十六"
+    },
+    "siZhu": {
+      "year": {
+        "gan": "壬",
+        "zhi": "申"
+      },
+      "month": {
+        "gan": "癸",
+        "zhi": "丑"
+      },
+      "day": {
+        "gan": "己",
+        "zhi": "丑"
+      },
+      "hour": {
+        "gan": "辛",
+        "zhi": "未"
+      }
+    },
+    "yinYang": "阴男",
+    "mingGongIndex": 6,
+    "shenGongIndex": 8,
+    "wuXingJu": {
+      "name": "水二局",
+      "number": 2
+    },
+    "gongs": [
+      {
+        "gong": "命宫",
+        "dizhi": "午",
+        "tiangan": "丙",
+        "mainStars": [
+          "太阳"
+        ],
+        "auxStars": [
+          "地劫"
+        ],
+        "sihua": [],
+        "daXian": {
+          "startAge": 2,
+          "endAge": 11,
+          "isCurrent": false,
+          "daXianGongName": "大田"
+        },
+        "liuNian": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "liuNianYear": 2026
+      },
+      {
+        "gong": "兄弟",
+        "dizhi": "巳",
+        "tiangan": "乙",
+        "mainStars": [
+          "武曲",
+          "破军"
+        ],
+        "auxStars": [
+          "铃星",
+          "天钺"
+        ],
+        "sihua": [
+          {
+            "star": "武曲",
+            "hua": "化忌"
+          }
+        ],
+        "daXian": {
+          "startAge": 12,
+          "endAge": 21,
+          "isCurrent": false,
+          "daXianGongName": "大福"
+        },
+        "liuNian": [
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "liuNianYear": 2025
+      },
+      {
+        "gong": "夫妻",
+        "dizhi": "辰",
+        "tiangan": "甲",
+        "mainStars": [
+          "天同"
+        ],
+        "auxStars": [
+          "地空"
+        ],
+        "sihua": [],
+        "daXian": {
+          "startAge": 22,
+          "endAge": 31,
+          "isCurrent": false,
+          "daXianGongName": "大父"
+        },
+        "liuNian": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "liuNianYear": 2024
+      },
+      {
+        "gong": "子女",
+        "dizhi": "卯",
+        "tiangan": "癸",
+        "mainStars": [],
+        "auxStars": [
+          "左辅",
+          "文昌",
+          "天魁"
+        ],
+        "sihua": [
+          {
+            "star": "左辅",
+            "hua": "化科"
+          }
+        ],
+        "daXian": {
+          "startAge": 32,
+          "endAge": 41,
+          "isCurrent": true,
+          "daXianGongName": "大命"
+        },
+        "liuNian": [
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41
+        ]
+      },
+      {
+        "gong": "财帛",
+        "dizhi": "寅",
+        "tiangan": "壬",
+        "mainStars": [],
+        "auxStars": [
+          "天马"
+        ],
+        "sihua": [],
+        "daXian": {
+          "startAge": 42,
+          "endAge": 51,
+          "isCurrent": false,
+          "daXianGongName": "大兄"
+        },
+        "liuNian": [
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51
+        ]
+      },
+      {
+        "gong": "疾厄",
+        "dizhi": "丑",
+        "tiangan": "癸",
+        "mainStars": [
+          "廉贞",
+          "七杀"
+        ],
+        "auxStars": [
+          "天喜"
+        ],
+        "sihua": [],
+        "daXian": {
+          "startAge": 52,
+          "endAge": 61,
+          "isCurrent": false,
+          "daXianGongName": "大夫"
+        },
+        "liuNian": [
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61
+        ],
+        "liuNianYear": 2033
+      },
+      {
+        "gong": "迁移",
+        "dizhi": "子",
+        "tiangan": "壬",
+        "mainStars": [
+          "天梁"
+        ],
+        "auxStars": [
+          "擎羊",
+          "天姚"
+        ],
+        "sihua": [
+          {
+            "star": "天梁",
+            "hua": "化禄"
+          }
+        ],
+        "daXian": {
+          "startAge": 62,
+          "endAge": 71,
+          "isCurrent": false,
+          "daXianGongName": "大子"
+        },
+        "liuNian": [
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71
+        ],
+        "liuNianYear": 2032
+      },
+      {
+        "gong": "交友",
+        "dizhi": "亥",
+        "tiangan": "辛",
+        "mainStars": [
+          "天相"
+        ],
+        "auxStars": [
+          "右弼",
+          "文曲",
+          "禄存"
+        ],
+        "sihua": [],
+        "daXian": {
+          "startAge": 72,
+          "endAge": 81,
+          "isCurrent": false,
+          "daXianGongName": "大财"
+        },
+        "liuNian": [
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81
+        ],
+        "liuNianYear": 2031
+      },
+      {
+        "gong": "官禄",
+        "dizhi": "戌",
+        "tiangan": "庚",
+        "mainStars": [
+          "巨门"
+        ],
+        "auxStars": [
+          "陀罗"
+        ],
+        "sihua": [],
+        "daXian": {
+          "startAge": 82,
+          "endAge": 91,
+          "isCurrent": false,
+          "daXianGongName": "大疾"
+        },
+        "liuNian": [
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91
+        ],
+        "liuNianYear": 2030
+      },
+      {
+        "gong": "田宅",
+        "dizhi": "酉",
+        "tiangan": "己",
+        "mainStars": [
+          "紫微",
+          "贪狼"
+        ],
+        "auxStars": [
+          "火星"
+        ],
+        "sihua": [
+          {
+            "star": "紫微",
+            "hua": "化权"
+          }
+        ],
+        "daXian": {
+          "startAge": 92,
+          "endAge": 101,
+          "isCurrent": false,
+          "daXianGongName": "大迁"
+        },
+        "liuNian": [
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101
+        ],
+        "liuNianYear": 2029
+      },
+      {
+        "gong": "福德",
+        "dizhi": "申",
+        "tiangan": "戊",
+        "mainStars": [
+          "天机",
+          "太阴"
+        ],
+        "auxStars": [
+          "天刑"
+        ],
+        "sihua": [],
+        "daXian": {
+          "startAge": 102,
+          "endAge": 111,
+          "isCurrent": false,
+          "daXianGongName": "大友"
+        },
+        "liuNian": [
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111
+        ],
+        "liuNianYear": 2028
+      },
+      {
+        "gong": "父母",
+        "dizhi": "未",
+        "tiangan": "丁",
+        "mainStars": [
+          "天府"
+        ],
+        "auxStars": [
+          "红鸾"
+        ],
+        "sihua": [],
+        "daXian": {
+          "startAge": 112,
+          "endAge": 121,
+          "isCurrent": false,
+          "daXianGongName": "大官"
+        },
+        "liuNian": [
+          112,
+          113,
+          114,
+          115,
+          116,
+          117,
+          118,
+          119,
+          120,
+          121
+        ],
+        "liuNianYear": 2027
+      }
+    ]
+  }
+}
