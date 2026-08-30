@@ -56,8 +56,7 @@ npx tsx run-chart.ts --year=2000 --month=1 --day=1 --hour=12 --minute=0 --gender
 ├── SKILL.md          ← Skill definition (trigger conditions, execution flow)
 ├── calculator/         ← Charting engine (mingpan for BaZi + iztro for Zi Wei Dou Shu + enrichBazi layer)
 ├── prompts/             ← Analysis prompts
-├── templates/            ← Poster templates
-└── fixtures/              ← Standard validation cases
+└── templates/            ← Poster templates
 ```
 
 ## 🏗️ How it works

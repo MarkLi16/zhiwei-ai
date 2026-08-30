@@ -173,11 +173,10 @@ ls node_modules >/dev/null 2>&1 || npm install
 │   ├── ziwei-prompt.md               ← 紫微独立分析（长文）
 │   ├── zonghe-yinzheng-prompt.md     ← ⭐ 综合印证（长文）
 │   └── zonghe-poster.md              ← ⭐ 综合印证（海报版 JSON 输出）
-├── templates/
-│   ├── report-zonghe-poster.html     ← 综合印证海报模板（占位符）
-│   ├── UI-DESIGN.md                  ← 视觉设计文档
-│   └── OUTPUT-SCHEMA.md              ← 输出结构规范
-└── fixtures/                         ← 7 个验证案例（Case A-G）
+└── templates/
+    ├── report-zonghe-poster.html     ← 综合印证海报模板（占位符）
+    ├── UI-DESIGN.md                  ← 视觉设计文档
+    └── OUTPUT-SCHEMA.md              ← 输出结构规范
 ```
 
 **注**：HTML 渲染目前**仅支持综合印证模式**。如用户选了八字独立 / 紫微独立又问"能不能出 HTML 报告"，告知"目前 HTML 海报仅对综合印证开放，建议选综合印证（含八字+紫微）以拿到海报"。

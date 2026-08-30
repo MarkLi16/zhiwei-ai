@@ -56,8 +56,7 @@ npx tsx run-chart.ts --year=2000 --month=1 --day=1 --hour=12 --minute=0 --gender
 ├── SKILL.md          ← Skill 定义（触发条件、执行流程）
 ├── calculator/         ← 排盘引擎（mingpan 八字 + iztro 紫微 + enrichBazi 补层）
 ├── prompts/             ← 分析提示词
-├── templates/            ← 海报模板
-└── fixtures/              ← 标准验证案例
+└── templates/            ← 海报模板
 ```
 
 ## 🏗️ 工作原理
