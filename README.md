@@ -6,7 +6,13 @@ AI 八字 + 紫微斗数排盘与综合印证 Skill
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 
-简体中文
+简体中文 | [English](./README.en.md)
+
+<br>
+
+<a href="./docs/jietu.png" target="_blank"><img src="./docs/jietu.png" alt="综合印证海报示例" width="680"></a>
+
+<sub>综合印证海报示例（合成命主，仅供展示）</sub>
 
 ---
 
