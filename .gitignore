@@ -2,3 +2,11 @@ node_modules/
 dist/
 *.log
 *.err
+
+# 排盘运行产物（chart.json / chart.txt / analysis.json / 生成的海报HTML），
+# 不进版本库——命理数据属于用户隐私，不应留在仓库历史里
+calculator/chart*.json
+calculator/chart*.txt
+calculator/analysis*.json
+*-zonghe.html
+!templates/*.html

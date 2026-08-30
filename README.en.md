@@ -26,6 +26,15 @@ It does three things a raw LLM is bad at:
 2. **Enrichment layer**: on top of the raw chart, a second layer computes pattern (格局) / strength (旺衰) / climate balance (调候) / clashes & combinations (刑冲合害) / canopy-cutting (盖头截脚) — giving the LLM a grounded basis for analysis.
 3. **Cross-verification**: cross-checks the conclusions from the two independent systems (BaZi and Zi Wei Dou Shu) — do the main themes agree, do the life-stage windows align, and which system to trust when they conflict.
 
+## ✨ Features
+
+- 🎯 **Accurate charting**: powered by open-source projects mingpan (BaZi, Apache-2.0) + iztro (Zi Wei Dou Shu, MIT), verified against test cases; enrichment layer regression-tested across 7 cases
+- 🧭 **Three analysis modes**: BaZi only / Zi Wei Dou Shu only / BaZi + Zi Wei Dou Shu cross-verification
+- 📜 **Two output formats**: in-depth Markdown essay + 🎴 single-file HTML poster (cross-verification exclusive)
+- 🖼️ **Ink-wash-style chart poster**: modern minimalist × Chinese ink-wash aesthetic, with a 12-palace Zi Wei chart + BaZi four-pillar chart + six-dimension cross-check, screenshot-friendly
+- 🛠️ **Cross-Agent**: one SKILL.md, works across mainstream Agents
+- 🔒 **Privacy-first**: all charting runs locally, no network required; run artifacts are gitignored by default
+
 ## Installation
 
 1. Clone this repository
