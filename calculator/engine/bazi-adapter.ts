@@ -95,11 +95,11 @@ export async function createBaziChartV2(birthInfo: BirthInfo): Promise<BaziChart
       .map((ln) => ({ year: ln.year, age: ln.age, ganZhi: toGanZhi(ln.stem, ln.branch) }));
     return {
       ganZhi,
-      startAge: d.startAge,
-      startYear: d.startYear,
-      endYear: d.endYear,
-      ganShiShen: getShiShen(dayMaster, ganZhi.gan),
-      zhiShiShen: getShiShen(dayMaster, (DIZHI_MAIN_QI as any)[ganZhi.zhi]),
+      startAge: Number(d.startAge),
+      startYear: Number(d.startYear),
+      endYear: Number(d.endYear),
+      ganShiShen: getShiShen(dayMaster, ganZhi.gan) as any,
+      zhiShiShen: getShiShen(dayMaster, (DIZHI_MAIN_QI as any)[ganZhi.zhi]) as any,
       liuNian,
     };
   });
