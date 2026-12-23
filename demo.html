@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>八字紫微 · 本地排盘体验</title>
+<style>
+  :root{--paper:#f4eddd;--ink:#2c2a26;--ink2:#5a554c;--cinnabar:#a63a2b;--gold:#c09a55;--line:#cbb98f;--card:#fbf6ea}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:"Kaiti SC","STKaiti","楷体","Songti SC",serif;background:var(--paper);color:var(--ink);line-height:1.65;padding:26px 16px}
+  .wrap{max-width:1120px;margin:0 auto}
+  header{text-align:center;margin-bottom:20px}
+  header h1{font-size:27px;letter-spacing:9px}
+  header p{color:var(--ink2);font-size:13.5px;margin-top:6px}
+  .badge{display:inline-block;font-size:12px;border:1px solid var(--line);border-radius:12px;padding:1px 10px;margin-left:6px;color:var(--ink2)}
+  .form{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;display:flex;flex-wrap:wrap;gap:14px;align-items:flex-end;justify-content:center;box-shadow:0 10px 30px rgba(60,45,20,.12)}
+  .field{display:flex;flex-direction:column;gap:4px;font-size:12.5px;color:var(--ink2)}
+  .field input,.field select{padding:8px 10px;border:1px solid var(--line);border-radius:8px;font-size:15px;background:#fffdf7;color:var(--ink);width:112px;font-family:inherit}
+  button{padding:10px 24px;background:var(--cinnabar);color:#fff;border:none;border-radius:10px;font-size:15px;letter-spacing:2px;cursor:pointer;font-family:inherit}
+  button:disabled{opacity:.55;cursor:not-allowed}
+  button.ghost{background:var(--gold)}
+  .status{text-align:center;margin:14px 0;color:var(--ink2);font-size:13.5px;min-height:20px}
+  .tabs{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+  .tabs button{background:#e9dfc6;color:var(--ink);font-size:14px;padding:8px 16px}
+  .tabs button.active{background:var(--ink);color:#fff}
+  .panel{display:none;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin-top:12px}
+  .panel.active{display:block}
+  iframe{width:100%;height:1650px;border:0;background:#fff;display:block}
+  .poster-stage{position:relative}
+  .reading{font-size:15px;line-height:1.9}
+  .rd-h{font-size:17px;margin:18px 0 8px;padding-left:9px;border-left:3px solid var(--cinnabar);letter-spacing:1px}
+  .rd-p{margin:6px 0}
+  .rd-li{margin:4px 0 4px 14px;color:var(--ink2)}
+  .rd-quote{margin:8px 0;padding:8px 12px;background:#f3ecd9;border-left:3px solid var(--gold);color:var(--ink2);font-size:13.5px}
+  .rd-fine{margin-top:14px;color:#9a8f76;font-size:12.5px}
+  pre{white-space:pre-wrap;word-break:break-all;background:#f3ecd9;border:1px solid var(--line);border-radius:10px;padding:14px;font-size:12px;max-height:460px;overflow:auto}
+  .row-actions{display:flex;gap:10px;justify-content:flex-end;margin-top:10px}
+  .disclaimer{margin-top:20px;text-align:center;font-size:12px;color:#9a8f76}
+  @media(max-width:760px){iframe{height:1200px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>命 盘 体 验</h1>
+    <p>本地算法排盘 · 八字 + 紫微斗数 · 排盘 / 水墨海报 / 长文解读 全链路<span class="badge" id="modeBadge">检测中…</span></p>
+  </header>
+
+  <div class="form">
+    <div class="field"><span>公历年</span><input id="year" type="number" value="1993" min="1900" max="2100"></div>
+    <div class="field"><span>月</span><input id="month" type="number" value="5" min="1" max="12"></div>
+    <div class="field"><span>日</span><input id="day" type="number" value="2" min="1" max="31"></div>
+    <div class="field"><span>时</span><input id="hour" type="number" value="12" min="0" max="23"></div>
+    <div class="field"><span>分</span><input id="minute" type="number" value="0" min="0" max="59"></div>
+    <div class="field"><span>性别</span>
+      <select id="gender"><option value="male">男</option><option value="female">女</option></select>
+    </div>
+    <button id="run">开始排盘</button>
+  </div>
+
+  <div class="status" id="status"></div>
+
+  <div id="result" style="display:none">
+    <div class="tabs">
+      <button class="active" data-tab="poster">水墨海报</button>
+      <button data-tab="reading">长文解读</button>
+      <button data-tab="json">排盘数据</button>
+    </div>
+
+    <div class="panel active" id="panel-poster">
+      <div class="poster-stage" id="posterStage">
+        <iframe id="posterFrame" title="命盘海报"></iframe>
+      </div>
+      <div class="row-actions">
+        <button class="ghost" id="openPoster">新窗口打开</button>
+        <button class="ghost" id="dlPoster">下载海报 HTML</button>
+      </div>
+    </div>
+
+    <div class="panel" id="panel-reading">
+      <div class="reading" id="readingBox"></div>
+      <div class="row-actions">
+        <button class="ghost" id="dlReading">下载解读 Markdown</button>
+      </div>
+    </div>
+
+    <div class="panel" id="panel-json">
+      <pre id="jsonBox"></pre>
+    </div>
+  </div>
+
+  <div class="disclaimer">内核为本项目自研排盘算法（本地离线计算）。内容属传统文化研究与娱乐参考，不构成医疗、投资、婚姻或法律决策依据。</div>
+</div>
+
+<script>
+  const $ = (id) => document.getElementById(id);
+  let lastPoster = '', lastReading = '';
+
+  document.querySelectorAll('.tabs button').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.tabs button').forEach((b) => b.classList.remove('active'));
+      document.querySelectorAll('.panel').forEach((p) => p.classList.remove('active'));
+      btn.classList.add('active');
+      $('panel-' + btn.dataset.tab).classList.add('active');
+    });
+  });
+
+  fetch('/api/status').then(r => r.json()).then(s => {
+    $('modeBadge').textContent = s.llm === 'on' ? '解读：大模型 ' + (s.model || '') : '解读：本地规则引擎';
+  }).catch(() => {});
+
+  async function runReport() {
+    const btn = $('run');
+    btn.disabled = true;
+    $('status').textContent = '正在本地排盘并生成报告…';
+    $('result').style.display = 'none';
+    try {
+      const res = await fetch('/api/report', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          year: +$('year').value, month: +$('month').value, day: +$('day').value,
+          hour: +$('hour').value, minute: +$('minute').value, gender: $('gender').value,
+        }),
+      });
+      const ret = await res.json();
+      if (!ret.ok) { $('status').textContent = '排盘失败：' + ret.msg; btn.disabled = false; return; }
+      lastPoster = ret.posterHtml;
+      lastReading = ret.reading;
+      const doc = $('posterFrame').contentDocument || $('posterFrame').contentWindow.document;
+      doc.open(); doc.write(ret.posterHtml); doc.close();
+      $('readingBox').innerHTML = renderReading(ret.reading);
+      $('jsonBox').textContent = JSON.stringify(ret.chart, null, 2);
+      $('status').textContent = '完成｜排盘：本地算法 ｜ 解读：' + (ret.source === 'llm' ? '大模型' : '本地规则引擎');
+      $('result').style.display = 'block';
+      fitPoster();
+    } catch (e) {
+      $('status').textContent = '请求失败：' + e.message;
+    }
+    btn.disabled = false;
+  }
+
+  function renderReading(md) {
+    const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    return md.split('\n').map((line) => {
+      let t = esc(line);
+      if (/^#\s+/.test(t)) return '<h3 class="rd-h">' + t.replace(/^#\s+/, '') + '</h3>';
+      t = t.replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
+      if (/^&gt;\s/.test(t)) return '<div class="rd-quote">' + t.replace(/^&gt;\s/, '') + '</div>';
+      if (/^\s*-\s/.test(t)) return '<div class="rd-li">• ' + t.replace(/^\s*-\s/, '') + '</div>';
+      if (/^\*(.+)\*$/.test(t)) return '<div class="rd-fine">' + t.replace(/^\*|\*$/g, '') + '</div>';
+      return t ? '<p class="rd-p">' + t + '</p>' : '';
+    }).join('');
+  }
+
+  function fitPoster() {
+    const stage = $('posterStage');
+    const frame = $('posterFrame');
+    let h = 1650;
+    try {
+      const d = frame.contentDocument;
+      if (d && d.body) h = Math.max(d.body.scrollHeight, d.documentElement.scrollHeight, 600) + 20;
+    } catch (e) {}
+    frame.style.height = h + 'px';
+    stage.style.height = h + 'px';
+  }
+  window.addEventListener('resize', fitPoster);
+  window.addEventListener('load', fitPoster);
+
+  function download(content, name, type) {
+    const blob = new Blob([content], { type });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = name;
+    a.click();
+    URL.revokeObjectURL(a.href);
+  }
+
+  $('dlPoster').addEventListener('click', () => download(lastPoster, '命盘海报.html', 'text/html;charset=utf-8'));
+  $('openPoster').addEventListener('click', () => {
+    const blob = new Blob([lastPoster], { type: 'text/html;charset=utf-8' });
+    window.open(URL.createObjectURL(blob), '_blank');
+  });
+  $('dlReading').addEventListener('click', () => download(lastReading, '命盘解读.md', 'text/markdown;charset=utf-8'));
+  $('run').addEventListener('click', runReport);
+</script>
+</body>
+</html>

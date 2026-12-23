@@ -11,12 +11,13 @@
   },
   "dependencies": {
     "iztro": "^2.6.0",
-    "mingpan": "^0.1.4",
-    "lunar-typescript": "^1.8.6"
+    "lunar-typescript": "^1.8.6",
+    "mingpan": "^0.1.4"
   },
   "devDependencies": {
-    "typescript": "~5.6.2",
+    "@types/node": "^22.0.0",
+    "ts-node": "^10.9.2",
     "tsx": "^4.23.0",
-    "@types/node": "^22.0.0"
+    "typescript": "~5.6.2"
   }
 }

@@ -1,0 +1,10 @@
+{
+  "name": "bazi-ziwei-skills-local",
+  "version": "1.0.0",
+  "private": true,
+  "description": "bazi-ziwei-skills 本地网页体验：本地算法排盘 + 水墨海报 + 长文解读",
+  "scripts": {
+    "start": "node server.js",
+    "build": "cd calculator && npm run build"
+  }
+}

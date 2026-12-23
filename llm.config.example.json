@@ -1,0 +1,5 @@
+{
+  "apiKey": "sk-你的阿里百炼APIKey",
+  "endpoint": "https://dashscope.aliyuncs.com/api/v1/services/aigc/text-generation/generation",
+  "model": "qwen-plus"
+}
